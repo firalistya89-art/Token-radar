@@ -10,7 +10,7 @@ What is built and verified is in this directory. What is still needed to submit 
 
 ## Still needed
 
-1. **A public GitHub repository, created after the competition opened (2026-11-14T10:00:00Z).** Commit this directory's contents (without `kit/` and without `out/`). It must carry an OSI-approved license (MIT `LICENSE` is included) and the README's make.fun badges.
+1. **A public GitHub repository, created after the competition opened (2026-11-14T10:00:00Z).** DONE 30 Nov 20:46 WIB: `firalistya89-art/Token-radar`, 14 files pushed by Muse via the GitHub API (commit `7d7b343`, verified via tree read), README badges set to the real owner/repo. Push access: fine-grained PAT 'muse-push' stored as connector `custom.github` (helper `~/workspace/custom-connectors/custom.github/bin/push_entry.py`).
    - In `README.md`, replace `OWNER` / `REPO` in the two badge URLs with the real GitHub owner and repository name. The pre-submit check refuses placeholders.
    - Set the repository's GitHub About: website on make.fun, topic `makefun`.
    - Ownership: either the GitHub owner is the GitHub login linked to the make.fun account, or the repo holds `.makefun/owner.json` with `{"wallet": "<base58 address>"}` naming a wallet linked to the account.
