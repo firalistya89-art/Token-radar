@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Token Radar — Pre-token DeFi, priced by the market</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <span class="radar-dot" aria-hidden="true"></span>
+      <div>
+        <h1>Token Radar</h1>
+        <p class="tagline">Every pre-token DeFi protocol, priced the way the market prices the ones that already launched.</p>
+      </div>
+    </div>
+    <p class="asof" id="asof"></p>
+  </div>
+</header>
+<main class="wrap" id="board">
+  <p class="loading">Loading the radar…</p>
+</main>
+<footer class="wrap foot">
+  <p><strong>What this is.</strong> Implied value is this entry's own claim, fitted from the snapshot's own live-token protocols — it is not a price, a forecast or investment advice. A protocol the snapshot records as having no token may still have one. Nothing here is investment advice.</p>
+  <p class="small" id="source-line"></p>
+</footer>
+<script src="../data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
